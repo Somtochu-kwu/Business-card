@@ -1,0 +1,27 @@
+body {
+  margin: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.nath-image {
+  width: 150px;
+}
+
+.profile {
+  display: flex;
+  justify-content: space-around;
+  width: 400px;
+  background-color: #75975e;
+  color: black;
+  margin: 0 auto;
+  border-bottom: 6px solid rgb(8, 37, 8);
+}
+.image {
+  margin: 20px;
+}
+.contents {
+  margin: 20px;
+  text-align: center;
+}
+.dotted {
+  border: 1px dotted darkgreen;
+}
